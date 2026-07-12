@@ -1,0 +1,66 @@
+{
+  "session_id": "office_administrator",
+  "role": "Office Administrator",
+  "company": "",
+  "track": "behavioral",
+  "status": "active",
+  "difficulty": "medium",
+  "context": {
+    "role": "Office Administrator",
+    "company": "Not specified",
+    "experience_level": "Mid-level (inferred from typical Office Administrator requirements)",
+    "required_skills": [
+      "Office management and coordination",
+      "Calendar and scheduling management",
+      "Written and verbal communication",
+      "Microsoft Office Suite (Word, Excel, Outlook, PowerPoint)",
+      "Filing and records management",
+      "Vendor and facilities coordination",
+      "Data entry and database management",
+      "Customer and visitor reception",
+      "Multi-tasking and prioritization",
+      "Confidentiality and discretion"
+    ],
+    "nice_to_have": [
+      "Experience with project management tools (e.g., Asana, Trello)",
+      "Familiarity with HR or payroll software",
+      "Event planning experience",
+      "Accounts payable or basic bookkeeping knowledge",
+      "Experience supporting C-suite executives",
+      "Knowledge of office supply procurement",
+      "Bilingual or multilingual abilities"
+    ],
+    "focus_topics": [
+      "Handling competing priorities and time management",
+      "Conflict resolution with vendors, staff, or visitors",
+      "Adapting to organizational change or process improvements",
+      "Maintaining confidentiality in sensitive situations",
+      "Collaborating cross-functionally with multiple departments",
+      "Problem-solving when resources or information are limited",
+      "Supporting team morale and office culture",
+      "Onboarding or training new employees",
+      "Managing high-stress or high-volume workloads",
+      "Communication and follow-through on action items"
+    ],
+    "candidate_strengths": [
+      "Unable to determine \u2014 no resume data provided"
+    ],
+    "candidate_gaps": [
+      "Unable to determine \u2014 no resume data provided; assume all required skills need verification during interview"
+    ]
+  },
+  "current_question": {
+    "question": "Tell me about a time when you had multiple urgent tasks competing for your attention at the same time. How did you decide what to prioritize, and what was the outcome?",
+    "competency": "Multi-tasking and prioritization",
+    "difficulty": "medium",
+    "follow_ups": [
+      "How did you communicate your priorities or any delays to the people waiting on you?",
+      "Looking back, would you have handled the prioritization differently? Why or why not?",
+      "Were there any tools or systems you used to help you keep track of everything in that situation?",
+      "How did you manage your stress level while juggling those competing demands?"
+    ]
+  },
+  "completed_questions": [],
+  "created_at": "2026-07-11T20:09:15.732969+00:00",
+  "updated_at": "2026-07-11T20:09:55.907076+00:00"
+}

@@ -1,0 +1,66 @@
+{
+  "session_id": "office_administrator",
+  "role": "Office Administrator",
+  "company": "",
+  "track": "behavioral",
+  "status": "active",
+  "difficulty": "medium",
+  "context": {
+    "role": "Office Administrator",
+    "company": "Not specified",
+    "experience_level": "Mid-level (inferred from typical Office Administrator requirements)",
+    "required_skills": [
+      "Office management and administration",
+      "Calendar and schedule management",
+      "Written and verbal communication",
+      "Microsoft Office Suite (Word, Excel, Outlook, PowerPoint)",
+      "File and records management",
+      "Data entry and database management",
+      "Customer and visitor reception",
+      "Multitasking and prioritization",
+      "Attention to detail",
+      "Organizational skills"
+    ],
+    "nice_to_have": [
+      "Experience with office management software (e.g., Google Workspace, Slack)",
+      "Basic bookkeeping or accounts payable/receivable knowledge",
+      "Event planning and coordination experience",
+      "HR administrative support experience",
+      "Familiarity with procurement and vendor management",
+      "Notary certification",
+      "Experience supporting C-suite or senior leadership"
+    ],
+    "focus_topics": [
+      "Handling competing priorities and time management",
+      "Conflict resolution with colleagues or external vendors",
+      "Adapting to unexpected changes or urgent requests",
+      "Maintaining confidentiality and handling sensitive information",
+      "Improving office processes or implementing new systems",
+      "Collaboration across departments",
+      "Managing difficult stakeholders or demanding executives",
+      "Onboarding support and team coordination",
+      "Problem-solving with limited resources",
+      "Communication and follow-through on tasks"
+    ],
+    "candidate_strengths": [
+      "Unable to determine \u2014 no resume data provided"
+    ],
+    "candidate_gaps": [
+      "Unable to determine \u2014 no resume data provided; candidate should be prepared to demonstrate all core administrative competencies from scratch during the interview"
+    ]
+  },
+  "current_question": {
+    "question": "Tell me about a time when you had multiple urgent tasks or deadlines competing for your attention at the same time. How did you decide what to prioritize, and what was the outcome?",
+    "competency": "Multitasking and prioritization",
+    "difficulty": "medium",
+    "follow_ups": [
+      "How did you communicate with the stakeholders whose tasks were lower on your priority list?",
+      "Looking back, would you have handled the prioritization differently? Why or why not?",
+      "What tools or systems did you use to keep track of everything on your plate that day?",
+      "Was there a situation where your prioritization decision turned out to be wrong? What did you learn from it?"
+    ]
+  },
+  "completed_questions": [],
+  "created_at": "2026-07-09T18:02:26.698260+00:00",
+  "updated_at": "2026-07-09T18:02:40.419612+00:00"
+}

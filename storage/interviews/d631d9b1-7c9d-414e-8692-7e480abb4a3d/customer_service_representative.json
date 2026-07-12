@@ -1,0 +1,73 @@
+{
+  "session_id": "customer_service_representative",
+  "role": "Customer Service Representative",
+  "company": "",
+  "track": "behavioral",
+  "status": "active",
+  "difficulty": "medium",
+  "context": {
+    "role": "Customer Service Representative",
+    "company": "Not specified",
+    "experience_level": "Entry to Mid-Level",
+    "required_skills": [
+      "Verbal and written communication",
+      "Active listening and empathy",
+      "Complaint resolution",
+      "Customer engagement",
+      "Problem-solving",
+      "CRM usage",
+      "Time management",
+      "Multitasking",
+      "Professionalism under pressure"
+    ],
+    "nice_to_have": [
+      "Experience with ticketing or helpdesk systems",
+      "Knowledge of customer satisfaction metrics (CSAT, NPS)",
+      "Upselling or cross-selling experience",
+      "Familiarity with live chat or email support tools",
+      "Multilingual communication ability"
+    ],
+    "focus_topics": [
+      "Handling difficult or upset customers with empathy",
+      "Resolving complaints efficiently and professionally",
+      "Managing high-volume interactions while maintaining quality",
+      "Prioritizing tasks and managing time under pressure",
+      "Collaborating with cross-functional teams to resolve issues",
+      "Maintaining accurate records and CRM logging",
+      "Demonstrating ownership and follow-through on customer issues",
+      "Adapting communication style to different audiences"
+    ],
+    "candidate_strengths": [
+      "Proven 100% CRM logging compliance at Smart Hire demonstrates attention to detail and data accuracy",
+      "Conducted 15-17 daily screening calls showing comfort with high-volume customer-facing interactions",
+      "Resolved cross-departmental operational issues at National Assembly showing problem-solving ability",
+      "Explicitly lists complaint resolution, empathy, and active listening as core skills",
+      "Strong written communication background reinforced by B.A. in English Language",
+      "Earned supervisor commendation for professional staff liaison across multiple departments",
+      "Demonstrated ability to handle high-stress situations with professionalism",
+      "Experience maintaining 100% on-time deliverables reflects reliability and accountability"
+    ],
+    "candidate_gaps": [
+      "No direct customer service job title or explicit customer-facing service role on resume",
+      "No mention of customer satisfaction metrics or KPIs (CSAT, first call resolution, etc.)",
+      "Limited exposure to customer service-specific tools or helpdesk platforms",
+      "No documented experience handling inbound customer complaints or service escalations",
+      "Lacks evidence of upselling, retention, or post-sale support experience",
+      "No mention of working in a B2C environment or serving end consumers directly"
+    ]
+  },
+  "current_question": {
+    "question": "Tell me about a time when you had to manage a high volume of interactions or tasks in a single day while still maintaining quality and attention to detail. How did you prioritize and what was the outcome?",
+    "competency": "Time management and multitasking under high-volume conditions",
+    "difficulty": "medium",
+    "follow_ups": [
+      "What specific system or method did you use to track where you were with each interaction or task?",
+      "Were there moments when the volume felt overwhelming? How did you stay composed and professional?",
+      "How did you ensure nothing fell through the cracks, especially for items that required follow-up?",
+      "If you were handling customer inquiries instead of the tasks you described, how would your approach change, if at all?"
+    ]
+  },
+  "completed_questions": [],
+  "created_at": "2026-07-08T20:20:08.880129+00:00",
+  "updated_at": "2026-07-08T20:20:22.268392+00:00"
+}

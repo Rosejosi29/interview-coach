@@ -1,0 +1,81 @@
+{
+  "session_id": "office_administrator",
+  "role": "Office Administrator",
+  "company": "",
+  "track": "behavioral",
+  "status": "active",
+  "difficulty": "medium",
+  "context": {
+    "role": "Office Administrator",
+    "company": "Not Specified",
+    "experience_level": "Entry to Mid-Level",
+    "required_skills": [
+      "Administrative support and office management",
+      "Scheduling and calendar management",
+      "Document preparation and record keeping",
+      "Communication (verbal and written)",
+      "MS Office Suite proficiency",
+      "Time management and multitasking",
+      "Filing and data entry",
+      "Coordination across departments",
+      "Problem-solving",
+      "Customer and stakeholder engagement"
+    ],
+    "nice_to_have": [
+      "Google Workspace proficiency",
+      "CRM software experience",
+      "Recruitment or HR coordination background",
+      "Project management knowledge",
+      "Canva or design tool familiarity",
+      "Digital literacy training experience",
+      "Experience in a government or large institutional setting"
+    ],
+    "focus_topics": [
+      "Managing competing priorities and deadlines",
+      "Handling confidential or sensitive information",
+      "Coordinating between multiple departments or stakeholders",
+      "Maintaining accurate records and documentation",
+      "Dealing with difficult situations or complaints professionally",
+      "Adapting to fast-paced or high-pressure environments",
+      "Supporting team members and leadership",
+      "Onboarding or training others on tools and processes",
+      "Communication and follow-through on tasks",
+      "Initiative and process improvement"
+    ],
+    "candidate_strengths": [
+      "Proven 100% accuracy in record keeping and on-time report submissions at the National Assembly",
+      "Hands-on experience supporting 5+ committee members in a formal government institution",
+      "Remote coordination experience as a Recruitment Coordinator managing high-volume daily screening",
+      "Strong written and verbal communication backed by a B.A. in English Language",
+      "Demonstrated CRM logging discipline with 100% client interaction tracking",
+      "Proficiency in MS Office Suite and Google Workspace",
+      "Commended by supervisors for professional inter-departmental staff liaison",
+      "Experience training clients on digital tools, showing ability to support office onboarding",
+      "Complaint resolution and customer engagement skills transferable to admin client-facing duties",
+      "Formal training in Office and Administrative Management and Project Management Basics"
+    ],
+    "candidate_gaps": [
+      "No explicit experience managing executive calendars or travel arrangements",
+      "Job description is unspecified, so industry-specific admin tools or software requirements are unknown",
+      "Limited evidence of budget tracking or procurement responsibilities",
+      "No mentioned experience with office vendor management or facilities coordination",
+      "Project management certification is still in progress (listed as 2026)",
+      "No demonstrated experience with formal office policy development or procedure documentation",
+      "Relatively short tenure in each role may raise questions about continuity"
+    ]
+  },
+  "current_question": {
+    "question": "Tell me about a time when you had multiple urgent tasks or deadlines competing for your attention at the same time. How did you decide what to prioritize, and what was the outcome?",
+    "competency": "Managing competing priorities and deadlines",
+    "difficulty": "medium",
+    "follow_ups": [
+      "How did you communicate with the stakeholders whose tasks were lower on your priority list?",
+      "Looking back, is there anything you would have done differently in how you managed that situation?",
+      "How do you typically organize your workload at the start of each day or week to prevent that kind of pressure from building up?",
+      "Have you ever had a situation where reprioritizing one task caused a problem elsewhere, and how did you handle it?"
+    ]
+  },
+  "completed_questions": [],
+  "created_at": "2026-07-09T17:43:48.413822+00:00",
+  "updated_at": "2026-07-09T17:44:01.515312+00:00"
+}
